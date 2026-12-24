@@ -9,7 +9,31 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: "Manrope", sans-serif; color: var(--ink); background: var(--bg); }
+@font-face { font-family: "lucide"; src: url("./node_modules/lucide-static/font/lucide.woff2") format("woff2"); }
 i[data-lucide] { font-family:"lucide" !important; font-style:normal; display:inline-grid; place-items:center; }
+.icon-badge::before { content:"\e474"; }
+.icon-contact::before { content:"\e09c"; }
+.icon-credit-card::before { content:"\e0aa"; }
+.icon-download::before { content:"\e0b2"; }
+.icon-image-plus::before { content:"\e1f7"; }
+.icon-landmark::before { content:"\e23a"; }
+.icon-layout-dashboard::before { content:"\e1c1"; }
+.icon-link-2::before { content:"\e103"; }
+.icon-log-out::before { content:"\e10e"; }
+.icon-mail::before { content:"\e10f"; }
+.icon-map-pin::before { content:"\e111"; }
+.icon-message-circle::before { content:"\e116"; }
+.icon-music-2::before { content:"\e34a"; }
+.icon-phone::before { content:"\e133"; }
+.icon-plus::before { content:"\e13d"; }
+.icon-qr-code::before { content:"\e1df"; }
+.icon-send::before { content:"\e152"; }
+.icon-settings::before { content:"\e154"; }
+.icon-users::before { content:"\e1a4"; }
+.icon-x::before { content:"\e1b2"; }
+.icon-instagram::before { content:"◎"; font-family:Arial,sans-serif; }
+.icon-facebook::before { content:"f"; font-family:Arial,sans-serif; font-weight:800; }
+.icon-linkedin::before { content:"in"; font-family:Arial,sans-serif; font-size:.8em; font-weight:800; }
 button, input, textarea { font: inherit; }
 button { cursor: pointer; }
 .app-shell { min-height: 100vh; display: grid; grid-template-columns: 238px 1fr; }

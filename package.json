@@ -3,13 +3,17 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "npx serve -s . -l 4173",
-    "dev": "npx serve -s . -l 4173"
+    "start": "vite --host 0.0.0.0 --port 4173",
+    "dev": "vite --host 0.0.0.0 --port 4173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
   },
   "devDependencies": {
-    "serve": "^14.2.4"
+    "serve": "^14.2.4",
+    "vite": "^8.4.6"
   },
   "dependencies": {
+    "firebase": "^13.5.1",
     "lucide": "^1.96.0",
     "lucide-static": "^1.96.0",
     "qrcode": "^1.5.4",

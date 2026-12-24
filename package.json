@@ -1,0 +1,18 @@
+{
+  "name": "qoldan",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve -s . -l 4173",
+    "dev": "npx serve -s . -l 4173"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  },
+  "dependencies": {
+    "lucide": "^1.96.0",
+    "lucide-static": "^1.96.0",
+    "qrcode": "^1.5.4",
+    "qrcode-generator": "^2.0.4"
+  }
+}

@@ -5,5 +5,5 @@ window.qrcode = qrcode;
 window.qoldanFirebase = { app, auth, db, isFirebaseConfigured };
 
 const application = document.createElement("script");
-application.src = "/app.js";
+application.src = "/qoldan/app.js";
 document.body.append(application);
